@@ -1,0 +1,9 @@
+{
+  "name": "itr-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Config-driven, law-version-aware income-tax computation engine (FY 2025-26): salaried + F&O, old vs new regime, with 44AB audit determination. Preparer core, human-in-the-loop.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
